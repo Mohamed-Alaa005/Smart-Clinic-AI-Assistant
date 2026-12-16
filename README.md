@@ -112,6 +112,13 @@ Never commit a bot token, API key, or Google credential to this repository. Keep
 
 The workflow file in this repository is token-free: the bot token was removed from all Telegram API URLs and replaced with the placeholder `YOUR_TELEGRAM_BOT_TOKEN`. Never upload the original workflow file that contains the real token to a public repository.
 
+## My Contribution
+Part One: message handling & appointment booking
+- Telegram bot with button-based menu (booking / inquiry)
+- Day & time-slot selection with Google Calendar check
+- Booking logging to Google Sheets
+- Cancel / modify booking flow
+
 ## Project documentation
 
 All planning and design documents are in this repository:
